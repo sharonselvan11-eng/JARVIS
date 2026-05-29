@@ -1,0 +1,10 @@
+# Python Environment
+.venv/
+__pycache__/
+
+# JARVIS Memory Vault & Vector DB
+jarvis_memory/
+
+# Temporary Audio Files
+*.mp3
+*.wav
